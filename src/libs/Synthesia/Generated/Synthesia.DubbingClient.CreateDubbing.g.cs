@@ -349,7 +349,7 @@ namespace Synthesia
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // Bad Request - Failed to create dubbing project. This can occur when: - The request validation fails - The source asset video URL is broken or inaccessible - There are errors creating the dubbed videos
+                            // Bad Request - Failed to create dubbing project. This can occur when: - The request validation fails - The source asset was not uploaded with POST /v2/assets, so it can't be moderated - The source asset video URL is broken or inaccessible - There are errors creating the dubbed videos
                             if ((int)__response.StatusCode == 400)
                             {
                                 string? __content_400 = null;
