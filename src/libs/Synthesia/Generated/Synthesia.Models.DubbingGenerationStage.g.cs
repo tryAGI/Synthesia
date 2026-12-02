@@ -15,23 +15,15 @@ namespace Synthesia
         /// <summary>
         ///
         /// </summary>
-        GeneratingAudio,
-        /// <summary>
-        ///
-        /// </summary>
-        GeneratingVideo,
-        /// <summary>
-        ///
-        /// </summary>
         Pending,
         /// <summary>
         ///
         /// </summary>
-        Translating,
+        Processing,
         /// <summary>
         ///
         /// </summary>
-        WaitingForImport,
+        Transforming,
     }
 
     /// <summary>
@@ -47,11 +39,9 @@ namespace Synthesia
             return value switch
             {
                 DubbingGenerationStage.Finalizing => "finalizing",
-                DubbingGenerationStage.GeneratingAudio => "generating_audio",
-                DubbingGenerationStage.GeneratingVideo => "generating_video",
                 DubbingGenerationStage.Pending => "pending",
-                DubbingGenerationStage.Translating => "translating",
-                DubbingGenerationStage.WaitingForImport => "waiting_for_import",
+                DubbingGenerationStage.Processing => "processing",
+                DubbingGenerationStage.Transforming => "transforming",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -63,11 +53,9 @@ namespace Synthesia
             return value switch
             {
                 "finalizing" => DubbingGenerationStage.Finalizing,
-                "generating_audio" => DubbingGenerationStage.GeneratingAudio,
-                "generating_video" => DubbingGenerationStage.GeneratingVideo,
                 "pending" => DubbingGenerationStage.Pending,
-                "translating" => DubbingGenerationStage.Translating,
-                "waiting_for_import" => DubbingGenerationStage.WaitingForImport,
+                "processing" => DubbingGenerationStage.Processing,
+                "transforming" => DubbingGenerationStage.Transforming,
                 _ => null,
             };
         }
