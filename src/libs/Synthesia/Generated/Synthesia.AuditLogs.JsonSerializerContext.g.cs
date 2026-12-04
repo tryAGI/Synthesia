@@ -28,6 +28,7 @@ namespace Synthesia
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Synthesia.Context))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Synthesia.Metadata))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Synthesia.Consolidation))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Synthesia.TargetType), TypeInfoPropertyName = "TargetType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Synthesia.AuditLogsPageResponse))]

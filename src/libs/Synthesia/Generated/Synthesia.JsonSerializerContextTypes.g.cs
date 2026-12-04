@@ -358,347 +358,351 @@ namespace Synthesia
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTime? Type80 { get; set; }
+        public global::Synthesia.Consolidation? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TargetType? Type81 { get; set; }
+        public global::System.DateTime? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.AuditLogsPageResponse? Type82 { get; set; }
+        public global::Synthesia.TargetType? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.AuditLogEvent>? Type83 { get; set; }
+        public global::Synthesia.AuditLogsPageResponse? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItem? Type84 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.AuditLogEvent>? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItemStatus? Type85 { get; set; }
+        public global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItem? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItemStep? Type86 { get; set; }
+        public global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItemStatus? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.UpsertVideoTranslationsSuccessApiResponse? Type87 { get; set; }
+        public global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItemStep? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItem>? Type88 { get; set; }
+        public global::Synthesia.UpsertVideoTranslationsSuccessApiResponse? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationStatusApiItemError? Type89 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.UpsertVideoTranslationsRunningWorkflowApiItem>? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationStatusApiItemErrorStatus? Type90 { get; set; }
+        public global::Synthesia.TranslationStatusApiItemError? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationStatusApiItemErrorErrorCode? Type91 { get; set; }
+        public global::Synthesia.TranslationStatusApiItemErrorStatus? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationStatusApiItemSuccess? Type92 { get; set; }
+        public global::Synthesia.TranslationStatusApiItemErrorErrorCode? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationStatusApiItemSuccessStatus? Type93 { get; set; }
+        public global::Synthesia.TranslationStatusApiItemSuccess? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationStatusApiItemSuccessStep? Type94 { get; set; }
+        public global::Synthesia.TranslationStatusApiItemSuccessStatus? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.GetVideoTranslationsApiResponse? Type95 { get; set; }
+        public global::Synthesia.TranslationStatusApiItemSuccessStep? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.TranslationsItem>? Type96 { get; set; }
+        public global::Synthesia.GetVideoTranslationsApiResponse? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TranslationsItem? Type97 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.TranslationsItem>? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.GetVideoTranslationsApiResponseTranslationDiscriminator? Type98 { get; set; }
+        public global::Synthesia.TranslationsItem? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.GetVideoTranslationsApiResponseTranslationDiscriminatorStatus? Type99 { get; set; }
+        public global::Synthesia.GetVideoTranslationsApiResponseTranslationDiscriminator? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CtaSettings? Type100 { get; set; }
+        public global::Synthesia.GetVideoTranslationsApiResponseTranslationDiscriminatorStatus? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TemplateResponse? Type101 { get; set; }
+        public global::Synthesia.CtaSettings? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TemplateResponseVisibility? Type102 { get; set; }
+        public global::Synthesia.TemplateResponse? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TemplateResponseAvatarEngine? Type103 { get; set; }
+        public global::Synthesia.TemplateResponseVisibility? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<object>? Type104 { get; set; }
+        public global::Synthesia.TemplateResponseAvatarEngine? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.TemplateListResponse? Type105 { get; set; }
+        public global::System.Collections.Generic.IList<object>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.TemplateResponse>? Type106 { get; set; }
+        public global::Synthesia.TemplateListResponse? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.Error? Type107 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.TemplateResponse>? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoFromTemplateApi? Type108 { get; set; }
+        public global::Synthesia.Error? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoFromTemplateApiVisibility? Type109 { get; set; }
+        public global::Synthesia.VideoFromTemplateApi? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoFromTemplateApiAvatarEngine? Type110 { get; set; }
+        public global::Synthesia.VideoFromTemplateApiVisibility? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoAssetCaptionTypesResponse? Type111 { get; set; }
+        public global::Synthesia.VideoFromTemplateApiAvatarEngine? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.ActorSettings? Type112 { get; set; }
+        public global::Synthesia.VideoAssetCaptionTypesResponse? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.ActorSettingsHorizontalAlign? Type113 { get; set; }
+        public global::Synthesia.ActorSettings? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.ActorSettingsStyle? Type114 { get; set; }
+        public global::Synthesia.ActorSettingsHorizontalAlign? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputBackgroundPosition? Type115 { get; set; }
+        public global::Synthesia.ActorSettingsStyle? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputBackgroundTrim? Type116 { get; set; }
+        public global::Synthesia.InputBackgroundPosition? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputVideoBackgroundSettings? Type117 { get; set; }
+        public global::Synthesia.InputBackgroundTrim? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputVideoBackgroundSettingsShortBackgroundContentMatchMode? Type118 { get; set; }
+        public global::Synthesia.InputVideoBackgroundSettings? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputVideoBackgroundSettingsLongBackgroundContentMatchMode? Type119 { get; set; }
+        public global::Synthesia.InputVideoBackgroundSettingsShortBackgroundContentMatchMode? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputBackgroundSettings? Type120 { get; set; }
+        public global::Synthesia.InputVideoBackgroundSettingsLongBackgroundContentMatchMode? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputSoundSettings? Type121 { get; set; }
+        public global::Synthesia.InputBackgroundSettings? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.Input? Type122 { get; set; }
+        public global::Synthesia.InputSoundSettings? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputScriptLanguage? Type123 { get; set; }
+        public global::Synthesia.Input? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.InputTransition? Type124 { get; set; }
+        public global::Synthesia.InputScriptLanguage? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.ParentSoundtrackRegion? Type125 { get; set; }
+        public global::Synthesia.InputTransition? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.ParentSoundSettings? Type126 { get; set; }
+        public global::Synthesia.ParentSoundtrackRegion? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.ParentSoundtrackRegion>? Type127 { get; set; }
+        public global::Synthesia.ParentSoundSettings? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.C2PAContentProvenanceResponse? Type128 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.ParentSoundtrackRegion>? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.ContentProvenanceResponse? Type129 { get; set; }
+        public global::Synthesia.C2PAContentProvenanceResponse? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoThumbnailTypesResponse? Type130 { get; set; }
+        public global::Synthesia.ContentProvenanceResponse? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoResponse? Type131 { get; set; }
+        public global::Synthesia.VideoThumbnailTypesResponse? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoResponseAspectRatio? Type132 { get; set; }
+        public global::Synthesia.VideoResponse? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.Input>? Type133 { get; set; }
+        public global::Synthesia.VideoResponseAspectRatio? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoResponseSoundtrack? Type134 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.Input>? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoResponseAvatarEngine? Type135 { get; set; }
+        public global::Synthesia.VideoResponseSoundtrack? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoResponseVisibility? Type136 { get; set; }
+        public global::Synthesia.VideoResponseAvatarEngine? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoResponseStatus? Type137 { get; set; }
+        public global::Synthesia.VideoResponseVisibility? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoListResponse? Type138 { get; set; }
+        public global::Synthesia.VideoResponseStatus? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.VideoResponse>? Type139 { get; set; }
+        public global::Synthesia.VideoListResponse? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateVideoRequest? Type140 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.VideoResponse>? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateVideoRequestAspectRatio? Type141 { get; set; }
+        public global::Synthesia.CreateVideoRequest? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateVideoRequestSoundtrack? Type142 { get; set; }
+        public global::Synthesia.CreateVideoRequestAspectRatio? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateVideoRequestAvatarEngine? Type143 { get; set; }
+        public global::Synthesia.CreateVideoRequestSoundtrack? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateVideoRequestVisibility? Type144 { get; set; }
+        public global::Synthesia.CreateVideoRequestAvatarEngine? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.UpdateVideoMetadataRequest? Type145 { get; set; }
+        public global::Synthesia.CreateVideoRequestVisibility? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.UpdateVideoMetadataRequestVisibility? Type146 { get; set; }
+        public global::Synthesia.UpdateVideoMetadataRequest? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.VideoXliffResponse? Type147 { get; set; }
+        public global::Synthesia.UpdateVideoMetadataRequestVisibility? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.WebhookResponse? Type148 { get; set; }
+        public global::Synthesia.VideoXliffResponse? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.WebhookListResponse? Type149 { get; set; }
+        public global::Synthesia.WebhookResponse? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.WebhookResponse>? Type150 { get; set; }
+        public global::Synthesia.WebhookListResponse? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateWebhookRequest? Type151 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.WebhookResponse>? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.CreateWebhookRequestEvent>? Type152 { get; set; }
+        public global::Synthesia.CreateWebhookRequest? Type152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateWebhookRequestEvent? Type153 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.CreateWebhookRequestEvent>? Type153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateTranslatedVideoFromXliffRequest? Type154 { get; set; }
+        public global::Synthesia.CreateWebhookRequestEvent? Type154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateTranslatedVideoFromXliffResponse? Type155 { get; set; }
+        public global::Synthesia.CreateTranslatedVideoFromXliffRequest? Type155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.OneOf<global::Synthesia.CreateDubbingProjectApiRequestFromSourceAssetId, global::Synthesia.CreateDubbingProjectApiRequestFromSourceVideoUrl?>? Type156 { get; set; }
+        public global::Synthesia.CreateTranslatedVideoFromXliffResponse? Type156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.GetTemplatesSourceItem>? Type157 { get; set; }
+        public global::Synthesia.OneOf<global::Synthesia.CreateDubbingProjectApiRequestFromSourceAssetId, global::Synthesia.CreateDubbingProjectApiRequestFromSourceVideoUrl?>? Type157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.GetTemplatesSourceItem? Type158 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.GetTemplatesSourceItem>? Type158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Synthesia.GetVideosSourceItem>? Type159 { get; set; }
+        public global::Synthesia.GetTemplatesSourceItem? Type159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.GetVideosSourceItem? Type160 { get; set; }
+        public global::System.Collections.Generic.IList<global::Synthesia.GetVideosSourceItem>? Type160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.GetVideosXliffXliffVersion? Type161 { get; set; }
+        public global::Synthesia.GetVideosSourceItem? Type161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type162 { get; set; }
+        public global::Synthesia.GetVideosXliffXliffVersion? Type162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.OneOf<global::Synthesia.CreateDubbingProjectApiResponseFail, global::Synthesia.CreateDubbingResponse2>? Type163 { get; set; }
+        public byte[]? Type163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateDubbingResponse2? Type164 { get; set; }
+        public global::Synthesia.OneOf<global::Synthesia.CreateDubbingProjectApiResponseFail, global::Synthesia.CreateDubbingResponse2>? Type164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Synthesia.CreateDubbingResponse3? Type165 { get; set; }
+        public global::Synthesia.CreateDubbingResponse2? Type165 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Synthesia.CreateDubbingResponse3? Type166 { get; set; }
 
         /// <summary>
         ///
