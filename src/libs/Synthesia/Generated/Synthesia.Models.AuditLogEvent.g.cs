@@ -100,6 +100,13 @@ namespace Synthesia
         public required global::Synthesia.Metadata Metadata { get; set; }
 
         /// <summary>
+        /// Set on events a client may show together with the others of the same key<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("consolidation")]
+        public global::Synthesia.Consolidation? Consolidation { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -124,6 +131,10 @@ namespace Synthesia
         /// <param name="metadata">
         /// Event metadata (timestamps).
         /// </param>
+        /// <param name="consolidation">
+        /// Set on events a client may show together with the others of the same key<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -135,7 +146,8 @@ namespace Synthesia
             global::Synthesia.Target target,
             global::Synthesia.Context context,
             object details,
-            global::Synthesia.Metadata metadata)
+            global::Synthesia.Metadata metadata,
+            global::Synthesia.Consolidation? consolidation)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Action = action ?? throw new global::System.ArgumentNullException(nameof(action));
@@ -145,6 +157,7 @@ namespace Synthesia
             this.Context = context ?? throw new global::System.ArgumentNullException(nameof(context));
             this.Details = details ?? throw new global::System.ArgumentNullException(nameof(details));
             this.Metadata = metadata ?? throw new global::System.ArgumentNullException(nameof(metadata));
+            this.Consolidation = consolidation;
         }
 
         /// <summary>
