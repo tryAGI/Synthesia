@@ -28,7 +28,7 @@ namespace Synthesia
 
         /// <summary>
         /// Whether to burn captions into the dubbed video.<br/>
-        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464<br/>
+        /// Default Value: false<br/>
         /// Example: false
         /// </summary>
         /// <example>false</example>
@@ -75,7 +75,7 @@ namespace Synthesia
         /// </param>
         /// <param name="burnedInCaptionsEnabled">
         /// Whether to burn captions into the dubbed video.<br/>
-        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464<br/>
+        /// Default Value: false<br/>
         /// Example: false
         /// </param>
         /// <param name="videoDuration">
