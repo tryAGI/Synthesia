@@ -4,14 +4,18 @@
 namespace Synthesia
 {
     /// <summary>
-    /// The engine EXPRESS avatars are rendered with: `express_3`, also the default when omitted. Requires the expressive avatars API entitlement for the workspace.
+    /// The engine EXPRESS avatars are rendered with: `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
     /// </summary>
     public enum TemplateResponseAvatarEngine
     {
         /// <summary>
-        /// `express_3`, also the default when omitted. Requires the expressive avatars API entitlement for the workspace.
+        /// `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
         /// </summary>
         Express3,
+        /// <summary>
+        /// `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
+        /// </summary>
+        Express3Turbo,
     }
 
     /// <summary>
@@ -27,6 +31,7 @@ namespace Synthesia
             return value switch
             {
                 TemplateResponseAvatarEngine.Express3 => "express_3",
+                TemplateResponseAvatarEngine.Express3Turbo => "express_3_turbo",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -38,6 +43,7 @@ namespace Synthesia
             return value switch
             {
                 "express_3" => TemplateResponseAvatarEngine.Express3,
+                "express_3_turbo" => TemplateResponseAvatarEngine.Express3Turbo,
                 _ => null,
             };
         }

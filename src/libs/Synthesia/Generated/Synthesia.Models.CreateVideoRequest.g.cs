@@ -75,7 +75,7 @@ namespace Synthesia
         public string? Title { get; set; }
 
         /// <summary>
-        /// The engine EXPRESS avatars are rendered with: `express_3`, also the default when omitted. Requires the expressive avatars API entitlement for the workspace.
+        /// The engine EXPRESS avatars are rendered with: `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("avatarEngine")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Synthesia.JsonConverters.CreateVideoRequestAvatarEngineJsonConverter))]
@@ -132,7 +132,7 @@ namespace Synthesia
         /// Title of the video to be shown on the share page.
         /// </param>
         /// <param name="avatarEngine">
-        /// The engine EXPRESS avatars are rendered with: `express_3`, also the default when omitted. Requires the expressive avatars API entitlement for the workspace.
+        /// The engine EXPRESS avatars are rendered with: `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
         /// </param>
         /// <param name="visibility">
         /// Public videos will be visible to anyone with a share URL.<br/>
