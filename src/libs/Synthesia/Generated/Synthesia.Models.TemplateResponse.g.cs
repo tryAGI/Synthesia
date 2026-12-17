@@ -69,7 +69,7 @@ namespace Synthesia
         public global::Synthesia.TemplateResponseVisibility? Visibility { get; set; }
 
         /// <summary>
-        /// The engine EXPRESS avatars are rendered with: `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
+        /// The engine EXPRESS avatars are rendered with: `express_3_turbo` (EXPRESS-3 Turbo, the default when omitted) or `express_3`. Requires the expressive avatars API entitlement for the workspace.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("avatarEngine")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Synthesia.JsonConverters.TemplateResponseAvatarEngineJsonConverter))]
@@ -161,7 +161,7 @@ namespace Synthesia
         /// Default Value: private
         /// </param>
         /// <param name="avatarEngine">
-        /// The engine EXPRESS avatars are rendered with: `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
+        /// The engine EXPRESS avatars are rendered with: `express_3_turbo` (EXPRESS-3 Turbo, the default when omitted) or `express_3`. Requires the expressive avatars API entitlement for the workspace.
         /// </param>
         /// <param name="brandKitId">
         /// Brand kit ID for the video. Defaults to 'workspace_default' if not set: the workspace's default brand kit is applied, and it can replace the template's avatars and styling. Use 'no_brand_kit' to keep the template's own styling and avatars, or a UUID for a custom brand kit.

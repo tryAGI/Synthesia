@@ -4,16 +4,16 @@
 namespace Synthesia
 {
     /// <summary>
-    /// The engine EXPRESS avatars are rendered with: `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
+    /// The engine EXPRESS avatars are rendered with: `express_3_turbo` (EXPRESS-3 Turbo, the default when omitted) or `express_3`. Requires the expressive avatars API entitlement for the workspace.
     /// </summary>
     public enum TemplateResponseAvatarEngine
     {
         /// <summary>
-        /// `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
+        /// `express_3_turbo` (EXPRESS-3 Turbo, the default when omitted) or `express_3`. Requires the expressive avatars API entitlement for the workspace.
         /// </summary>
         Express3,
         /// <summary>
-        /// `express_3` (the default when omitted) or `express_3_turbo` (EXPRESS-3 Turbo, opt-in). Requires the expressive avatars API entitlement for the workspace.
+        /// `express_3_turbo` (EXPRESS-3 Turbo, the default when omitted) or `express_3`. Requires the expressive avatars API entitlement for the workspace.
         /// </summary>
         Express3Turbo,
     }
