@@ -11,6 +11,10 @@ namespace Synthesia
         /// <summary>
         ///
         /// </summary>
+        AttemptCompleted,
+        /// <summary>
+        ///
+        /// </summary>
         VideoCompleted,
         /// <summary>
         ///
@@ -30,6 +34,7 @@ namespace Synthesia
         {
             return value switch
             {
+                CreateWebhookRequestEvent.AttemptCompleted => "attempt.completed",
                 CreateWebhookRequestEvent.VideoCompleted => "video.completed",
                 CreateWebhookRequestEvent.VideoFailed => "video.failed",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -42,6 +47,7 @@ namespace Synthesia
         {
             return value switch
             {
+                "attempt.completed" => CreateWebhookRequestEvent.AttemptCompleted,
                 "video.completed" => CreateWebhookRequestEvent.VideoCompleted,
                 "video.failed" => CreateWebhookRequestEvent.VideoFailed,
                 _ => null,
