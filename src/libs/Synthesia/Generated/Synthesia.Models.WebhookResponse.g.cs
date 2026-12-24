@@ -23,6 +23,12 @@ namespace Synthesia
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("events")]
+        public global::System.Collections.Generic.IList<string>? Events { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("secret")]
         public string? Secret { get; set; }
 
@@ -55,6 +61,7 @@ namespace Synthesia
         /// </summary>
         /// <param name="createdAt"></param>
         /// <param name="id"></param>
+        /// <param name="events"></param>
         /// <param name="secret"></param>
         /// <param name="status">
         /// Included only in responses
@@ -67,6 +74,7 @@ namespace Synthesia
         public WebhookResponse(
             object? createdAt,
             string? id,
+            global::System.Collections.Generic.IList<string>? events,
             string? secret,
             object? status,
             object? lastUpdatedAt,
@@ -74,6 +82,7 @@ namespace Synthesia
         {
             this.CreatedAt = createdAt;
             this.Id = id;
+            this.Events = events;
             this.Secret = secret;
             this.Status = status;
             this.LastUpdatedAt = lastUpdatedAt;
