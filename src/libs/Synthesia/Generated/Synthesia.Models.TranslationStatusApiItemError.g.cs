@@ -16,6 +16,12 @@ namespace Synthesia
         public required string Language { get; set; }
 
         /// <summary>
+        /// The ID of the translated video, or null if it does not exist yet or cannot be found. The video can be fetched through `GET /v2/videos/{video_id}` once `status` is `complete` and `step` is `generation`. Drafts (`status` is `complete` and `step` is `translation`) are not returned there.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("videoId")]
+        public global::System.Guid? VideoId { get; set; }
+
+        /// <summary>
         /// Default Value: error
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
@@ -41,6 +47,9 @@ namespace Synthesia
         /// </summary>
         /// <param name="language"></param>
         /// <param name="errorCode"></param>
+        /// <param name="videoId">
+        /// The ID of the translated video, or null if it does not exist yet or cannot be found. The video can be fetched through `GET /v2/videos/{video_id}` once `status` is `complete` and `step` is `generation`. Drafts (`status` is `complete` and `step` is `translation`) are not returned there.
+        /// </param>
         /// <param name="status">
         /// Default Value: error
         /// </param>
@@ -50,9 +59,11 @@ namespace Synthesia
         public TranslationStatusApiItemError(
             string language,
             global::Synthesia.TranslationStatusApiItemErrorErrorCode errorCode,
+            global::System.Guid? videoId,
             global::Synthesia.TranslationStatusApiItemErrorStatus? status)
         {
             this.Language = language ?? throw new global::System.ArgumentNullException(nameof(language));
+            this.VideoId = videoId;
             this.Status = status;
             this.ErrorCode = errorCode;
         }
