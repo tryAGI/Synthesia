@@ -16,6 +16,12 @@ namespace Synthesia
         public required string Language { get; set; }
 
         /// <summary>
+        /// The ID of the translated video, or null if it does not exist yet or cannot be found. The video can be fetched through `GET /v2/videos/{video_id}` once `status` is `complete` and `step` is `generation`. Drafts (`status` is `complete` and `step` is `translation`) are not returned there.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("videoId")]
+        public global::System.Guid? VideoId { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("status")]
@@ -43,15 +49,20 @@ namespace Synthesia
         /// <param name="language"></param>
         /// <param name="status"></param>
         /// <param name="step"></param>
+        /// <param name="videoId">
+        /// The ID of the translated video, or null if it does not exist yet or cannot be found. The video can be fetched through `GET /v2/videos/{video_id}` once `status` is `complete` and `step` is `generation`. Drafts (`status` is `complete` and `step` is `translation`) are not returned there.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public TranslationStatusApiItemSuccess(
             string language,
             global::Synthesia.TranslationStatusApiItemSuccessStatus status,
-            global::Synthesia.TranslationStatusApiItemSuccessStep step)
+            global::Synthesia.TranslationStatusApiItemSuccessStep step,
+            global::System.Guid? videoId)
         {
             this.Language = language ?? throw new global::System.ArgumentNullException(nameof(language));
+            this.VideoId = videoId;
             this.Status = status;
             this.Step = step;
         }
