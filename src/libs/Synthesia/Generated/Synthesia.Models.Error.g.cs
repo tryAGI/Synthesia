@@ -22,6 +22,12 @@ namespace Synthesia
         public string? Context { get; set; }
 
         /// <summary>
+        ///
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("message")]
+        public string? Message { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -32,15 +38,18 @@ namespace Synthesia
         /// </summary>
         /// <param name="error1"></param>
         /// <param name="context"></param>
+        /// <param name="message"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public Error(
             string error1,
-            string? context)
+            string? context,
+            string? message)
         {
             this.Error1 = error1 ?? throw new global::System.ArgumentNullException(nameof(error1));
             this.Context = context;
+            this.Message = message;
         }
 
         /// <summary>
